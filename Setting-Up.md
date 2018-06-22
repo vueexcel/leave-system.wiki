@@ -11,7 +11,7 @@ Click on the metamask icon, it will ask you for a seed phase and password. Compl
 
 Once all are done, you have metamask setup complete like this
 
-[[https://github.com/username/repository/blob/master/img/2.png]]
+[[https://github.com/vueexcel/leave-system/raw/master/wiki/2.png]]
 
 Right now you are connected to Etherium mainnet as seen, also it shows an icon which if you click you can create new accounts. 
 
@@ -21,11 +21,11 @@ Next we neet to connect to rinkeby network. This is a testing network where you 
 
 For this click on mainnet icon and switch to rinkeby. 
 
-[[https://github.com/username/repository/blob/master/img/3.png]]
+[[https://github.com/vueexcel/leave-system/raw/master/wiki/3.png]]
 
 Once you switch to rinkeby network, click on the icon and create a new account. 
 
-[[https://github.com/username/repository/blob/master/img/4.png]]
+[[https://github.com/vueexcel/leave-system/raw/master/wiki/4.png]]
 
 Once you create account, it should show a new account with 0 ETH.
 
@@ -38,29 +38,29 @@ You can get free ETH from here.
 
 Copy your ETH address from metamask as shown
 
-[[https://github.com/username/repository/blob/master/img/5.png]]
+[[https://github.com/vueexcel/leave-system/raw/master/wiki/5.png]]
 
 
 You need to share this address is social media, facebook or google or twitter. Read the instructions given on this page
 For me i did a tweet on twitter 
-[[https://github.com/username/repository/blob/master/img/7.png]]
+[[https://github.com/vueexcel/leave-system/raw/master/wiki/7.png]]
 
 Next need to copy the tweet url from twitter and paste that into the faucet
 
-[[https://github.com/username/repository/blob/master/img/8.png]]
+[[https://github.com/vueexcel/leave-system/raw/master/wiki/8.png]]
 
 
 Click on give me Ether and wait for sometime
 
-[[https://github.com/username/repository/blob/master/img/9.png]]
+[[https://github.com/vueexcel/leave-system/raw/master/wiki/9.png]]
 
 Next it will show as funded 
 
-[[https://github.com/username/repository/blob/master/img/9.png]]
+[[https://github.com/vueexcel/leave-system/raw/master/wiki/9.png]]
 
 Check your metamask, all ETH should be in your account
 
-[[https://github.com/username/repository/blob/master/img/11.png]]
+[[https://github.com/vueexcel/leave-system/raw/master/wiki/11.png]]
 
 Now you have 18.75 ETH to play around with!!! COOL
 
