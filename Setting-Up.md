@@ -5,8 +5,7 @@ This is a small guide which will help you setup metamask.io and also setup a fre
 You need to install metamask.io extension on your browser. Vist the website https://metamask.io/  and follow the installation instructions. 
 
 After you install you see metamask icon on your browser like this 
-
-[[https://github.com/username/repository/blob/master/img/1.png|alt=1]]
+[[https://github.com/vueexcel/leave-system/raw/master/wiki/1.png]]
 
 Click on the metamask icon, it will ask you for a seed phase and password. Complete all the steps. 
 
