@@ -1,5 +1,7 @@
 This is a small guide which will help you setup metamask.io and also setup a free account. 
 
+All steps below are mandatory, you need to get some free ETH as well to perform transactions. 
+
 ## Step1
 
 You need to install metamask.io extension on your browser. Vist the website https://metamask.io/  and follow the installation instructions. 
