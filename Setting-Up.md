@@ -67,6 +67,14 @@ Check your metamask, all ETH should be in your account
 Now you have 18.75 ETH to play around with!!! COOL
 
 
+## Step4
+
+When you will be making transactions like login, apply leave etc you need to spend some ETH. 
+When doing this on the website using metamask, a popup will come when your doing transctions  like this
+
+[[https://github.com/vueexcel/leave-system/raw/master/wiki/12.png]]
+
+Make sure you submit such transactions. If you don't the app won't work properly.
 
 
 
